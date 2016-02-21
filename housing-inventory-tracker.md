@@ -1,7 +1,7 @@
-# Function: 
+# Function
 A web service that stores, retrieves, and enables editing of current and historical housing unit inventory.
 Unit level housing inventory is required, so that the proper per-unit capacity is matched to the correct household size.  For each unit, we will store:
-*housing unit uuid
+* housing unit uuid
 *project uuid (which indicates project type)
 *address
 *number of beds (actual)
