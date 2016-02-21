@@ -8,7 +8,7 @@ The three separate microservices are:
 
 [Housing Inventory Tracker](Housing Inventory Tracker) - Stores and serves housing inventory data.
 
-Housing Matching Service - Matches clients to housing projects using assessment scores from custom client intake surveys.
+[Housing Matching Service](housing-matching-service) - Matches clients to housing projects using assessment scores from custom client intake surveys.
 
 Custom Survey Builder - Enables the design and storage of custom client intake surveys.  This can be used to create scorable client intake assessments.
 
