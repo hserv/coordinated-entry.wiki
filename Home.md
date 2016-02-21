@@ -4,3 +4,11 @@ The Coordinated Entry System (CES) is implemented as three separate microservice
 
 The CES does not provide a user interface, but it provides CES data via APIs to apps which provide a user interface.  Currently, the [CTA HOME App](http://ctagroup.org/home-app-2/) is the only such app.
 
+The three separate microservices are:
+
+Housing Inventory Tracker - Stores and serves housing inventory data.
+
+Housing Matching Service - Matches clients to housing projects using assessment scores from custom client intake surveys.
+
+Custom Survey Builder - Enables the design and storage of custom client intake surveys.  This can be used to create scorable client intake assessments.
+
