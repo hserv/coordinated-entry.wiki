@@ -6,7 +6,7 @@ The CES does not provide a user interface, but it provides CES data via APIs to 
 
 The three separate microservices are:
 
-Housing Inventory Tracker - Stores and serves housing inventory data.
+[Housing Inventory Tracker] - Stores and serves housing inventory data.
 
 Housing Matching Service - Matches clients to housing projects using assessment scores from custom client intake surveys.
 
