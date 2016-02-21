@@ -10,5 +10,5 @@ The three separate microservices are:
 
 [Housing Matching Service](housing-matching-service) - Matches clients to housing projects using assessment scores from custom client intake surveys.
 
-Custom Survey Builder - Enables the design and storage of custom client intake surveys.  This can be used to create scorable client intake assessments.
+[Custom Survey Builder](custom-survey-builder) - Enables the design and storage of custom client intake surveys.  This can be used to create scorable client intake assessments.
 
