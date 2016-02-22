@@ -8,7 +8,7 @@
 * Documentation
 * Deployment
 
-ER Diagram - [link to original doc](https://docs.google.com/drawings/d/130Q3oiHictswZ4jDfS8p3nOqLkn66Cr2kM0UatDWIp8)
+ER Diagram - [link to editable doc](https://docs.google.com/drawings/d/130Q3oiHictswZ4jDfS8p3nOqLkn66Cr2kM0UatDWIp8)
 
 ![](https://docs.google.com/drawings/d/130Q3oiHictswZ4jDfS8p3nOqLkn66Cr2kM0UatDWIp8/pub?w=2880&h=2880)
 
