@@ -1,4 +1,5 @@
-# Function: Implement a web service which matches clients to housing services according to a predefined algorithm, and returns matches to authorized requestors (using existing HMISLynk Authorization service).  The web service also enables historical data element retrieval and editing.   
+# Function: 
+Implement a web service which matches clients to housing services according to a predefined algorithm, and returns matches to authorized requestors (using existing HMISLynk Authorization service).  The web service also enables historical data element retrieval and editing.   
 
 ## Algorithm
 * references the unmatched clients’ VI-SPDAT scores to determine matches 
