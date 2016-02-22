@@ -7,14 +7,14 @@ assessment age and location prioritizations
 * community defined local priorities to determine suitable projects the client is eligible
 
 ## Tracking
-tracks matched clients and units
-tracks rejections (from manual override of automated matching)
-email notifications - uses HMISLynk’s existing notification service for this functionality - for matches and rejections
+* tracks matched clients and units
+* tracks rejections (from manual override of automated matching)
+* email notifications - uses HMISLynk’s existing notification service for this functionality - for matches and rejections
 
 # Technical Implications of Housing Matching Service Component
 * database schema changes
-** web service implementation
-** use existing auth service and role based access controls
+ * web service implementation
+ * use existing auth service and role based access controls
 * various roles for overrides, reviews to be coordinated with HOME App developers
 * API publishing on AnyPoint for app developers to reference
 * Testing 
