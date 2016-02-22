@@ -7,3 +7,6 @@
 * Testing 
 * Documentation
 * Deployment
+
+ER Diagram
+[!](https://docs.google.com/drawings/d/130Q3oiHictswZ4jDfS8p3nOqLkn66Cr2kM0UatDWIp8/pub?w=1920&h=1920)
