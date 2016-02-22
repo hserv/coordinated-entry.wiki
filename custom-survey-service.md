@@ -1,3 +1,7 @@
+#Functional Requirements
+* stores surveys, keeping track of survey owner, and whether the survey is locked or open to editing, and the list of questions associated with the survey.
+* stores
+
 # Technical Implications of VI-SPDAT Survey Response Web Service Component
 * database schema changes
 * web service implementation
