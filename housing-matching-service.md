@@ -21,3 +21,5 @@ assessment age and location prioritizations
 * Testing 
 * Documentation
 * Deployment
+
+![](https://docs.google.com/drawings/d/139jz1KuboHkR2IBx-rwsjWEOWCNUBDFISKbg-d0HIwc/pub?w=960&h=600)
