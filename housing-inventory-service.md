@@ -23,3 +23,5 @@ Unit level housing inventory is required, so that the proper per-unit capacity i
 * API publishing on AnyPoint for app developers to reference
 * Testing 
 * Documentation
+
+![](https://docs.google.com/drawings/d/139jz1KuboHkR2IBx-rwsjWEOWCNUBDFISKbg-d0HIwc/pub?w=960&h=600)
