@@ -14,3 +14,5 @@ The three separate microservices are:
 
 [Custom Survey Service](custom-survey-service) - Enables the design and storage of custom client intake surveys.  This can be used to create scoreable client intake assessments.
 
+![](https://docs.google.com/drawings/d/1fpd_ab8jSZb-u9KcHz0Q-tLD0SdhFZhkyFusqsPmYeI/pub?w=2880&h=2880)
+
