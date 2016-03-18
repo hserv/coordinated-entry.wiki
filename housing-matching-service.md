@@ -1,5 +1,11 @@
 # Function: 
-Implement a web service which matches clients to housing services according to a predefined algorithm, and returns matches to authorized requestors (using existing HMISLynk Authorization service).  The web service also enables historical data element retrieval and editing.   
+Implement a web service which matches clients to housing services according to a predefined algorithm, and returns matches to authorized requestors (using existing HMISLynk Authorization service).  The web service also enables historical data element retrieval and editing.  
+
+## Functional Requirements
+* All functionality must be exposed via an API posted at [Housing Match Anypoint API Site](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58608/versions/60916) 
+* All API calls must be authenticated via HMISLynk's existing OAuth service with normal HMISLynk user accounts
+* Housing Match Service should be a new role set up within HMISLynk's user service 
+ 
 
 ## Algorithm
 * references the unmatched clients’ VI-SPDAT scores to determine matches 
