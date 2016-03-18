@@ -1,6 +1,9 @@
 #Functional Requirements
 * stores surveys, keeping track of survey owner, and whether the survey is locked or open to editing, and the list of questions associated with the survey.
-* stores
+* stores survey responses
+* All functionality must be exposed via an API posted at [Survey Service Anypoint API Site](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58607/versions/60915) 
+* All API calls must be authenticated via HMISLynk's existing OAuth service with normal HMISLynk user accounts
+* Survey service should be a new role set up within HMISLynk's user service 
 
 # Technical Implications of VI-SPDAT Survey Response Web Service Component
 * database schema changes
