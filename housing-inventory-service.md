@@ -12,9 +12,14 @@ Unit level housing inventory is required, so that the proper per-unit capacity i
 * client assessment id (VI-SPDAT)
 * client id
 * metadata
-* family/single/unit (boolean 
+* family/single/unit (boolean)
 * notes
 * metadata
+
+#Functional Requirements of Housing Inventory Storage Component
+* All functionality must be exposed via an API posted at [Housing Inventory Anypoint API Site](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58593/versions/60900) 
+* All API calls must be authenticated via HMISLynk's existing OAuth service with normal HMISLynk user accounts
+* Housing Inventory Manager should be a new role set up within HMISLynk's user service 
 
 #Technical Implications of Housing Inventory Storage Component
 * database schema changes to add per unit tracking (aggregate already exists)
