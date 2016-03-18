@@ -30,3 +30,4 @@ Unit level housing inventory is required, so that the proper per-unit capacity i
 * Documentation
 
 ![](https://docs.google.com/drawings/d/139jz1KuboHkR2IBx-rwsjWEOWCNUBDFISKbg-d0HIwc/pub?w=960&h=600)
+original image is [here](https://docs.google.com/drawings/d/139jz1KuboHkR2IBx-rwsjWEOWCNUBDFISKbg-d0HIwc/edit?usp=sharing)
