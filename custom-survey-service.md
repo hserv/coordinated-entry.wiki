@@ -5,7 +5,7 @@
 * All API calls must be authenticated via HMISLynk's existing OAuth service with normal HMISLynk user accounts
 * Survey service should be a new role set up within HMISLynk's user service 
 
-# Technical Implications of VI-SPDAT Survey Response Web Service Component
+# Technical Implications of Survey Web Service Component
 * database schema changes
 * web service implementation
 * use existing auth service and role based access controls
