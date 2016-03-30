@@ -1,4 +1,5 @@
 
+----- February 22nd ----- 
 eric_jahn [12:37 PM] 
 @javier: So the way I currently have it, survey questions are editable and can be associated with a given survey.  I wanted to ask you about the survey locking functionality, since there are at least a couple ways we could go about implementing it.
 
@@ -94,12 +95,6 @@ ok excellent
 
 eric_jahn [12:59 PM] 
 I like draw.io for shared ERDs, because it has all the technical symbols, but google draw is just easier, so I'll start with that, and then move it to something better, like er master.
-
-[12:59] 
-I almost wrote "er hamster".  ehehehe
-
-javier [1:15 PM] 
-lol
 
 
 ----- February 23rd -----
