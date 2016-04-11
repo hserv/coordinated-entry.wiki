@@ -12,7 +12,8 @@ Implement a web service which matches clients to housing services according to a
 * references the unmatched clients’ VI-SPDAT scores to determine matches 
 assessment age and location prioritizations
 * methods to allow for user overrides of automated matches
-* community defined local priorities to determine suitable projects the client is eligible
+* community defined local priorities to determine suitable projects the client is eligible.
+
 #### Score Calculation Flowchart
 ![](https://github.com/hserv/coordinated-entry/blob/master/housing-matching/docs/HLD/score-calculation.png)
 
