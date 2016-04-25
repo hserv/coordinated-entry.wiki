@@ -16,9 +16,8 @@
 * Documentation
 * Deployment
 
-ER Diagram - [link to editable doc](https://docs.google.com/drawings/d/130Q3oiHictswZ4jDfS8p3nOqLkn66Cr2kM0UatDWIp8)
-
-![](hhttps://raw.githubusercontent.com/hserv/coordinated-entry/master/survey/docs/ERMaster_Survey.png)
+ER Diagram
+![](https://raw.githubusercontent.com/hserv/coordinated-entry/master/survey/docs/ERMaster_Survey.png)
 
 original file [here](https://github.com/hserv/coordinated-entry/blob/master/survey/docs/ERMaster_Survey.png)
 
