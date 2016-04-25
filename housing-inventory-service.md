@@ -29,6 +29,6 @@ Unit level housing inventory is required, so that the proper per-unit capacity i
 * Testing 
 * Documentation
 
-![](https://docs.google.com/drawings/d/139https://raw.githubusercontent.com/hserv/coordinated-entry/master/housing_inventory/doc/housing_inventory_erd/housing_inventory.pngjz1KuboHkR2IBx-rwsjWEOWCNUBDFISKbg-d0HIwc/pub?w=960&h=600)
+![](https://raw.githubusercontent.com/hserv/coordinated-entry/master/housing_inventory/doc/housing_inventory_erd/housing_inventory.pngjz1KuboHkR2IBx-rwsjWEOWCNUBDFISKbg-d0HIwc/pub?w=960&h=600)
 
 original image is [here](https://github.com/hserv/coordinated-entry/blob/master/housing_inventory/doc/housing_inventory_erd/housing_inventory.png)
