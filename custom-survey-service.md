@@ -18,5 +18,7 @@
 
 ER Diagram - [link to editable doc](https://docs.google.com/drawings/d/130Q3oiHictswZ4jDfS8p3nOqLkn66Cr2kM0UatDWIp8)
 
-![](https://docs.google.com/drawings/d/130Q3oiHictswZ4jDfS8p3nOqLkn66Cr2kM0UatDWIp8/pub?w=2880&h=2880)
+![](https://github.com/hserv/coordinated-entry/blob/master/survey/docs/ERMaster_Survey_update7.png)
+
+original file [here](https://github.com/hserv/coordinated-entry/blob/master/survey/docs/ERMaster_Survey_update7.png)
 
