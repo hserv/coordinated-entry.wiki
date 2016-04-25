@@ -35,4 +35,6 @@ assessment age and location prioritizations
 * Documentation
 * Deployment
 
-![](https://docs.google.com/drawings/d/139jz1KuboHkR2IBx-rwsjWEOWCNUBDFISKbg-d0HIwc/pub?w=960&h=600)
+![](https://raw.githubusercontent.com/hserv/coordinated-entry/master/housing-matching/docs/erd_draft.PNG)
+
+original image [here](https://github.com/hserv/coordinated-entry/blob/master/housing-matching/docs/erd_draft.PNG)
