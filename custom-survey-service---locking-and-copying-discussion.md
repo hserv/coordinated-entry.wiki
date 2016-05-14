@@ -45,11 +45,6 @@ yes, makes sense.  but if the question is locked, then even if they copy the sur
 [12:48] 
 Do you have a link to their survey bank stuff in the home app?
 
-[12:49] 
-Also, I was looking at the home repo, and I think you guys might want to merge your meteor branch into master.
-
-[12:49] 
-I mean, meteor isn't a side suggestion, but the main line of your coordinated work. (edited)
 
 javier [12:50 PM] 
 right but the locked questions are only hud specific stuff which they can't edit
