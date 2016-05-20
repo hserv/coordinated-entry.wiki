@@ -5,7 +5,7 @@ The Survey is basically divided into two types.
 * NON VI-SPDAT or Custom survey
 
 #Audience:
-Survey microservices support basically two types of users
+Survey microservices support basically two types of users.
 1. Admin User (Home_App)
 2. Client User
 
