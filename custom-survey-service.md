@@ -6,8 +6,8 @@ The Survey is basically divided into two types.
 
 #Audience:
 Survey microservices support basically two types of users.
-1. Admin User (Home_App)
-2. Client User
+* Admin User (Home_App)
+* Client User
 
 #1. Admin User(Home_App):
   Admin users have the administrator access to modify the survey and respective fields as per requirement. This team is divided into multiple roles such as  Admin, Super Admin, User Admin etc. Each role has its own access control over the micro-services secured by OAuth2.0 framework.
