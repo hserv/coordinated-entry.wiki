@@ -1,8 +1,11 @@
 #Overview:
 
-The Survey is basically divided into two types.
-* VI-SPDAT (Assessment)
-* NON VI-SPDAT or Custom survey
+The current survey service functionality is basically divided into two current types:
+# VI-SPDAT (a scored assessment, with 3 sub-types: Individual, Family, and Transition Age Youth)
+# NON VI-SPDAT custom assessments and surveys (not scored)
+
+In the future:
+* Potentially other hard-coded assessments (like VI-SPDAT) in the future
 
 #Audience:
 Survey microservices support basically two types of users.
