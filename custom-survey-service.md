@@ -8,13 +8,15 @@ The current survey service functionality is basically divided into two current p
 In the future:
 * Potentially other hard-coded assessments (like VI-SPDAT) in the future
 
-#Audience:
+#User Roles:
 Survey microservices support basically two types of 3rd party App users (The [CTA Home App](http://ctagroup.org/home-app-2/) is our only current app using this service).
-* Admin User (Home_App)
-* Client User
+* Admin User - modifies survey questions, designs surveys from questions, using the 3rd party app interface
+* Client User - collects homeless client responses using the 3rd party app interface
+
+Each role has its own access control over the micro-services secured by OAuth2.0 framework.
 
 #1. Admin User(Home_App):
-  Admin users have the administrator access to modify the survey and respective fields as per requirement. This team is divided into multiple roles such as  Admin, Super Admin, User Admin etc. Each role has its own access control over the micro-services secured by OAuth2.0 framework.
+  Admin users have the ability to create and edit questions and then group them into surveys and assessments. 
 
 #2. Client User: 
   As per survey service clients are defined as the end users who are gonna use this  micro services to take survey/assessment. 
