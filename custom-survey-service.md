@@ -6,7 +6,7 @@ The current survey service functionality is basically divided into two current p
 1. NON VI-SPDAT custom assessment and survey (not scored) definition and response storage
 
 In the future:
-* Potentially other hard-coded assessments (like VI-SPDAT) in the future
+* Potentially other hard-coded assessments (similar to the VI-SPDAT)
 
 #User Roles:
 Survey microservices support basically two types of 3rd party App users (The [CTA Home App](http://ctagroup.org/home-app-2/) is our only current app using this service).
