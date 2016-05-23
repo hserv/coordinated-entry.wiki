@@ -9,7 +9,7 @@ In the future:
 * Potentially other hard-coded assessments (similar to the VI-SPDAT)
 
 #User Roles:
-Survey microservices support basically two types of 3rd party App users (The  is our only current app using this service).
+Survey microservices support basically two types of 3rd party App users (The [CTA Home App](http://ctagroup.org/home-app-2/) is currently the only app using this service).
 
 Each role has its own access control over the micro-services secured by OAuth2.0 framework.
 
