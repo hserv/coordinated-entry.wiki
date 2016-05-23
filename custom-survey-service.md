@@ -11,7 +11,7 @@ In the future:
 #User Roles:
 Survey microservices support basically two types of 3rd party App users (The [CTA Home App](http://ctagroup.org/home-app-2/) is our only current app using this service).
 * Admin User - modifies survey questions, designs surveys from questions, using the 3rd party app interface
-* Client User - collects homeless client responses using the 3rd party app interface
+* Client User - collects homeless client survey/assessment responses using the 3rd party app interface
 
 Each role has its own access control over the micro-services secured by OAuth2.0 framework.
 
