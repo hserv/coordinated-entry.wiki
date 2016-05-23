@@ -9,12 +9,11 @@ In the future:
 * Potentially other hard-coded assessments (similar to the VI-SPDAT)
 
 #User Roles:
-Survey microservices support basically two types of 3rd party App users (The [CTA Home App](http://ctagroup.org/home-app-2/) is currently the only app using this service).
-
-Each role has its own access control over the micro-services secured by OAuth2.0 framework.
+This survey microservice supports two types of 3rd party App user roles.  Each role has its own access control over the micro-services secured by OAuth2.0 framework.
 
 #1. Admin User:
-  Admin users have the ability to create and edit questions and then group them into surveys and assessments, using the 3rd party app user interface ([CTA Home App](http://ctagroup.org/home-app-2/))
+  Admin users have the ability to create and edit questions and then group them into surveys and assessments, using the 3rd party app user interface.  The [CTA Home App](http://ctagroup.org/home-app-2/) is currently the only app using this microservice.
+
 
 #2. Survey User: 
   Survey Users use this micro service to complete surveys/assessments on behalf of homeless clientele. 
