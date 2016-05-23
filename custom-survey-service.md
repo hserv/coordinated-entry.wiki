@@ -1,9 +1,9 @@
 #Overview:
 
-The current survey service functionality is basically divided into two current types:
+The current survey service functionality is basically divided into two current parts:
 
-1. VI-SPDAT: a proprietary (can be used, but only by officially trained personnel) scored assessment, with 3 sub-types: Individual, Family, and Transition Age Youth
-1. NON VI-SPDAT custom assessments and surveys (not scored)
+1. VI-SPDAT assessment response storage: a proprietary (can be used, but only by officially trained personnel) scored assessment, with 3 sub-types: Individual, Family, and Transition Age Youth
+1. NON VI-SPDAT custom assessment and survey (not scored) definition and response storage
 
 In the future:
 * Potentially other hard-coded assessments (like VI-SPDAT) in the future
