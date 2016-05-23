@@ -9,7 +9,7 @@ In the future:
 * Potentially other hard-coded assessments (like VI-SPDAT) in the future
 
 #Audience:
-Survey microservices support basically two types of users.
+Survey microservices support basically two types of 3rd party App users (The [CTA Home App](http://ctagroup.org/home-app-2/) is our only current app using this service).
 * Admin User (Home_App)
 * Client User
 
@@ -64,4 +64,3 @@ ER Diagram
 ![](https://raw.githubusercontent.com/hserv/coordinated-entry/master/survey/docs/ERMaster_Survey.png)
 
 original file [here](https://github.com/hserv/coordinated-entry/blob/master/survey/docs/ERMaster_Survey.png)
-
