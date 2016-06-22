@@ -59,6 +59,6 @@ Section score: Each Section have some scores which will be calculated based on t
 
 
 ER Diagram
-![](https://raw.githubusercontent.com/hserv/coordinated-entry/master/survey/docs/ERMaster_Survey.png)
+![](https://raw.githubusercontent.com/hserv/coordinated-entry/master/hmis-survey-api/doc/Survey%20ERD.png)
 
-original file [here](https://github.com/hserv/coordinated-entry/blob/master/survey/docs/ERMaster_Survey.png)
+original file [here](https://raw.githubusercontent.com/hserv/coordinated-entry/master/hmis-survey-api/doc/Survey%20ERD.png)
