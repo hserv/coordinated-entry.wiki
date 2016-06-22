@@ -17,3 +17,5 @@ The three separate microservices are:
 ![](https://docs.google.com/drawings/d/1fpd_ab8jSZb-u9KcHz0Q-tLD0SdhFZhkyFusqsPmYeI/pub?w=2880&h=2880)
 
 [link to editable diagram](https://docs.google.com/drawings/d/1fpd_ab8jSZb-u9KcHz0Q-tLD0SdhFZhkyFusqsPmYeI/edit?usp=sharing)
+
+Content in this wiki is released under Attribution-ShareAlike 4.0 International (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
