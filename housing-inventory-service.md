@@ -31,7 +31,9 @@ Unit level housing inventory is required, so that the proper per-unit capacity i
   * a new table called eligibility requirements, that has the unit id as the foreign key.  Then how do we represent a requirement?  Just a series of random text strings, or do we have predefined picklists?
     * eric [3:26] Maybe a date range constraining the effective/end date of the requirement.  Also Gender picklists.  Age category picklists, etc.. 
     * javier [3:27 PM] That is actually  something we have been working on as well.  I think  we need fields for all UDEs and income, disability, housing status and residence prior to project entry  not to mention age [3:27] And chronically homeless calculation
-## Testing 
+
+## Testing
+
 ## Documentation
 
 ![](https://raw.githubusercontent.com/hserv/coordinated-entry/master/housing_inventory/doc/housing_inventory_erd/housing_inventory.png)
