@@ -15,7 +15,7 @@ assessment age and location prioritizations
 * community defined local priorities to determine suitable projects the client is eligible.
 
 #### Matching Flowchart
-![](https://github.com/hserv/coordinated-entry/blob/master/housing-matching/docs/high-level-diagram/matching-flowchart.png)
+![](https://github.com/hserv/coordinated-entry/blob/master/housing-matching/docs/high-level-documents/matching-flowchart.png)
 
 ## Tracking
 * tracks matched clients and units
