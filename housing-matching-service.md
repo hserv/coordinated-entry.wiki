@@ -14,11 +14,8 @@ assessment age and location prioritizations
 * methods to allow for user overrides of automated matches
 * community defined local priorities to determine suitable projects the client is eligible.
 
-#### Score Calculation Flowchart
-![](https://github.com/hserv/coordinated-entry/blob/master/housing-matching/docs/HLD/score-calculation.png)
-
 #### Matching Flowchart
-![](https://github.com/hserv/coordinated-entry/blob/master/housing-matching/docs/HLD/matching-flowchart.png)
+![](https://github.com/hserv/coordinated-entry/blob/master/housing-matching/docs/high-level-diagram/matching-flowchart.png)
 
 ## Tracking
 * tracks matched clients and units
