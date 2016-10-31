@@ -1,5 +1,7 @@
 # Welcome to the coordinated-entry wiki  ![](https://licensebuttons.net/l/by-sa/3.0/88x31.png)
 
+[![Join the chat at https://gitter.im/hserv/coordinated-entry](https://badges.gitter.im/hserv/coordinated-entry.svg)](https://gitter.im/hserv/coordinated-entry?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
 In this context, a Coordinated Entry System (CES) is a Dept. of Housing and Urban Development/housing specific initiative, matching people looking for housing, with available housing in their community. This project is adding an open source CES to an existing open source Homeless Management Information System, named [HMISLynk](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki).
 
 This specific Coordinated Entry System CES is implemented as three separate microservices running within the [HMISLynk data warehouse system](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki).
