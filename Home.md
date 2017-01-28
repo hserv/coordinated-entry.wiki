@@ -2,9 +2,9 @@
 
 [![Join the chat at https://gitter.im/hserv/coordinated-entry](https://badges.gitter.im/hserv/coordinated-entry.svg)](https://gitter.im/hserv/coordinated-entry?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
-In this context, a Coordinated Entry System (CES) is a Dept. of Housing and Urban Development/housing specific initiative, matching people looking for housing, with available housing in their community. This project is adding an open source CES to an existing open source Homeless Management Information System, named [HMISLynk](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki).
+In this context, a Coordinated Entry System (CES) is a Dept. of Housing and Urban Development/housing specific initiative, matching people looking for housing, with available housing in their community. This project is adding an open source CES to an existing open source Homeless Management Information System, named [HSLynk](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki).
 
-This specific Coordinated Entry System CES is implemented as three separate microservices running within the [HMISLynk data warehouse system](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki).
+This specific Coordinated Entry System CES is implemented as three separate microservices running within the [HSLynk data warehouse system](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki).
 
 The CES does not provide any user interface, but it provides CES data via APIs to apps which provide a user interface.  Currently, the [CTA HOME App](http://ctagroup.org/home-app-2/) is the only such app.
 
