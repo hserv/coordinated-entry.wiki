@@ -2,7 +2,7 @@
 Implement a web service which matches clients to housing services according to a predefined algorithm, and returns matches to authorized requestors (using existing HSLynk Authorization service).  The web service also enables historical data element retrieval and editing.  
 
 ## Functional Requirements
-* All functionality must be exposed via an API posted at [Housing Match Anypoint API Site](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/60339/versions/62798) 
+* All functionality must be exposed via an API posted at [Housing Match API Site](https://hmis-api.github.io/housing-matching-service-api/) 
 * All API calls must be authenticated via HSLynk's existing OAuth service with normal HSLynk user accounts
 * Housing Match Service should be a new role set up within HSLynk's user service 
 * Work off the https://github.com/servinglynk/hmis-lynk-open-source/tree/feature-multi-schema
