@@ -22,7 +22,7 @@ You can create surveys which contain a given HMIS Data Standard's questions (v20
 ### How to update responses in HMIS schema
 1) Use the question's specific *updateURITemplate* to also add the response to the HMIS version specific schema.  This will validate the response, and store the response in a place from which HMIS reports can be generated.  API call example: 
 
-  ``[paste example here]``
+    ``[paste example here]``
 
 2) The *updateURITemplate* will be maintained for each HUD question of type dropdown. Responses should be submitted using the *updateURITemplate*. Please note that this *updateURITemplate* is only a reference API that needs to be invoked to update the response. You need to map the exact request body from the API documentation that is relevant to the *updateURITemplate*.
 
