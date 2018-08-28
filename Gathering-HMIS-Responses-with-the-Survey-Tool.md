@@ -1,1 +1,1 @@
-text
+You can create surveys which contain an HMIS Data Standard's questions.
