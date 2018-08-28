@@ -1,11 +1,11 @@
 You can create surveys which contain a given HMIS Data Standard's questions (v2017, v2016, etc., see [versions](https://github.com/hmis-interop/logical-model/wiki/HMIS-Data-Standard-Versions) ).
 
 ### Fetch HUD questions
-1) GET HMIS/HUD Questions using version specific HMIS APIs API Call example:
+* GET HMIS/HUD Questions using version specific HMIS APIs API Call example:
 
 ### Copy HMIS version specific questions over to a new or existing custom question group
-2) Question group(s) can be created using the following API (Example) :
-3) Add the HUD question to the question group using the the following API (Example):
+* Question group(s) can be created using the following API (Example) :
+* Add the HUD question to the question group using the the following API (Example):
 
 ### Now that HUD questions are part of survey schema, you can access both HUD questions and custom survey questions in the same way using the following API (Example) :
 
