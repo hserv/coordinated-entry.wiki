@@ -1,5 +1,6 @@
 You can create surveys which contain a given HMIS Data Standard's questions (v2017, v2016, etc., see [versions](https://github.com/hmis-interop/logical-model/wiki/HMIS-Data-Standard-Versions) ).
 
 # Steps
-1) copy HMIS version specific questions over to a new or existing custom question group API call example:
-2) 
+1) Copy HMIS version specific questions over to a new or existing custom question group. API call example:
+1) Put that question into a survey.  API call example:
+1) Collect the user's response after presenting the user the HMIS question and Picklist values obtained in the first step. Use the previous API call's response to call the UpdateURI .  API call example:
