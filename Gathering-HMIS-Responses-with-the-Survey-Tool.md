@@ -1,1 +1,1 @@
-You can create surveys which contain an HMIS Data Standard's questions.
+You can create surveys which contain a given HMIS Data Standard's questions (v2017, v2016, etc., see ).
