@@ -13,7 +13,7 @@ You can create surveys which contain a given HMIS Data Standard's questions (v20
 ### How to update responses in HMIS schema
 1) Use the question's specific UpdateURITemplate to also add the response to the HMIS version specific schema.  This will validate the response, and store the response in a place from which HMIS reports can be generated.  API call example: 
 
-1) The *updateURITemplate* will be maintained for each HUD question of type dropdown. Responses should be submitted using the *updateURITemplate*. Please note that this *updateURITemplate* is only reference API that need to be invoked to update the response. You need to map the exact request body from the API documentation that is relevant to the *updateURITemplate*
+1) The *updateURITemplate* will be maintained for each HUD question of type dropdown. Responses should be submitted using the *updateURITemplate*. Please note that this *updateURITemplate* is only a reference API that needs to be invoked to update the response. You need to map the exact request body from the API documentation that is relevant to the *updateURITemplate*
 
 1) The HMIS responses separately stored in the HMIS version specific schemas (v2017, v2016, etc.) will be available via the Data Warehouse also and used for canned HUD HMIS report generation, but not as JSON documents; just as tabular response codes, with the HMIS questions and picklist enumeration response values also available in separate tables in the same schema. 
 
