@@ -1,4 +1,4 @@
-You can create surveys which contain a given HUD HMIS Data Standard's questions (v2017, v2016, etc., see [versions](https://github.com/hmis-interop/logical-model/wiki/HMIS-Data-Standard-Versions) ).
+*You can create surveys which contain a given HUD HMIS Data Standard's questions (v2017, v2016, etc., see [versions](https://github.com/hmis-interop/logical-model/wiki/HMIS-Data-Standard-Versions)).*
 
 ### Fetch HUD HMIS questions
 * GET HMIS/HUD Questions using version specific HMIS APIs.  Here is an API Call example:
