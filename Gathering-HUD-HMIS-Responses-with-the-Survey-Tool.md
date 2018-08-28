@@ -1,16 +1,16 @@
-You can create surveys which contain a given HMIS Data Standard's questions (v2017, v2016, etc., see [versions](https://github.com/hmis-interop/logical-model/wiki/HMIS-Data-Standard-Versions) ).
+You can create surveys which contain a given HUD HMIS Data Standard's questions (v2017, v2016, etc., see [versions](https://github.com/hmis-interop/logical-model/wiki/HMIS-Data-Standard-Versions) ).
 
-### Fetch HUD questions
+### Fetch HUD HMIS questions
 * GET HMIS/HUD Questions using version specific HMIS APIs.  Here is an API Call example:
 
   ``[paste example here]``
 
-### Copy HMIS version specific questions over to a new or existing custom question group
+### Copy HUD HMIS version specific questions over to a new or existing custom question group
 * Question group(s) can be created using the following API (Example):
 
   ``[paste example here]``
 
-* Add the HUD question to the question group using the following API (Example):
+* Add the HUD HMIS question to the question group using the following API (Example):
 
   ``[paste example here]``
 
@@ -19,7 +19,7 @@ You can create surveys which contain a given HMIS Data Standard's questions (v20
 
   ``[paste example here]``
 
-### How to update responses in HMIS schema
+### Update responses in HUD HMIS schema (necessary for canned HUD HMIS reports to work)
 1) Use the question's specific *updateURITemplate* to also add the response to the HMIS version specific schema.  This will validate the response, and store the response in a place from which HMIS reports can be generated.  API call example: 
 
     ``[paste example here]``
