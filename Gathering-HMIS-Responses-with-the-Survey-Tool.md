@@ -14,7 +14,7 @@ You can create surveys which contain a given HMIS Data Standard's questions (v20
 
   ``[paste example here]``
 
-### Get responses to HUD HMIS questions
+### Get survey responses to HUD HMIS questions
 * Now that HUD HMIS questions are part of survey schema, you can access both HUD questions and custom survey questions in the same way using the following API (Example):
 
   ``[paste example here]``
