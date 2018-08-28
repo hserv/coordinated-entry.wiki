@@ -3,25 +3,25 @@ You can create surveys which contain a given HMIS Data Standard's questions (v20
 ### Fetch HUD questions
 * GET HMIS/HUD Questions using version specific HMIS APIs.  Here is an API Call example:
 
-``[paste example here]``
+  ``[paste example here]``
 
 ### Copy HMIS version specific questions over to a new or existing custom question group
 * Question group(s) can be created using the following API (Example):
 
-``[paste example here]``
+  ``[paste example here]``
 
 * Add the HUD question to the question group using the following API (Example):
 
-``[paste example here]``
+  ``[paste example here]``
 
 ### Now that HUD questions are part of survey schema, you can access both HUD questions and custom survey questions in the same way using the following API (Example):
 
-``[paste example here]``
+  ``[paste example here]``
 
 ### How to update responses in HMIS schema
 1) Use the question's specific UpdateURITemplate to also add the response to the HMIS version specific schema.  This will validate the response, and store the response in a place from which HMIS reports can be generated.  API call example: 
 
-``[paste example here]``
+  ``[paste example here]``
 
 2) The *updateURITemplate* will be maintained for each HUD question of type dropdown. Responses should be submitted using the *updateURITemplate*. Please note that this *updateURITemplate* is only a reference API that needs to be invoked to update the response. You need to map the exact request body from the API documentation that is relevant to the *updateURITemplate*
 
