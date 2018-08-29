@@ -26,6 +26,8 @@
 
 2) The *updateURITemplate* will be maintained for each HUD question of type dropdown. Responses should be submitted using the *updateURITemplate*. Please note that this *updateURITemplate* is only a reference API that needs to be invoked to update the response. You need to map the exact request body from the API documentation that is relevant to the *updateURITemplate*.
 
+    ``[paste example here]``
+
 ### Access the HUD and Survey Schema Data from the Big Data Warehouse
 
 #### HUD HMIS Schema Data
