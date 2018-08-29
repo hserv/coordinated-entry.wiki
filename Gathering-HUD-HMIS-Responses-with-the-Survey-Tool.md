@@ -33,7 +33,7 @@ If the HUD question is relationshiptohoh and this field belongs to enrollment en
 
     GET hmis-clientapi/rest/v2017/clients/{clientid}/enrollments/{enrollmentid}
 
-    Docs: [https://www.hslynk.com/hmis-api/?urls.primaryName=2017%20Apis#/default/PUT_clients-clientid-enrollments-enrollmentid](https://www.hslynk.com/hmis-api/?urls.primaryName=2017%20Apis#/default/PUT_clients-clientid-enrollments-enrollmentid)
+    API Docs: [https://www.hslynk.com/hmis-api/?urls.primaryName=2017%20Apis#/default/PUT_clients-clientid-enrollments-enrollmentid](https://www.hslynk.com/hmis-api/?urls.primaryName=2017%20Apis#/default/PUT_clients-clientid-enrollments-enrollmentid)
 
 ### Access the HUD and Survey Schema Data from the Big Data Warehouse
 
