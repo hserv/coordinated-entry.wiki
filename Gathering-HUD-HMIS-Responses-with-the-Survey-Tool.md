@@ -3,26 +3,21 @@
 ### Fetch HUD HMIS questions
 * GET HMIS/HUD Questions using version specific HMIS APIs.  Here is an API call example:
 
-   ```
-    https://www.hslynk.com/hmis-api/#/default/GET_questions_V2```
+    https://www.hslynk.com/hmis-api/#/default/GET_questions_V2
 
 ### Copy HUD HMIS version specific questions over to a new or existing custom question group
 * Question group(s) can be created using the following API (example):
 
-  ```
-    https://www.hslynk.com/hmis-api/?urls.primaryName=Survey%20Service%20Api#/default/POST_questiongroups```
+    https://www.hslynk.com/hmis-api/?urls.primaryName=Survey%20Service%20Api#/default/POST_questiongroups
 
 * Add the HUD HMIS question to the question group using the following API (example):
-
-  ```
-    https://www.hslynk.com/hmis-api/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-questiongroups-questiongroupid-questions```
+  
+    https://www.hslynk.com/hmis-api/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-questiongroups-questiongroupid-questions
 
 ### Get survey responses to HUD HMIS questions
 * Now that HUD HMIS questions are part of survey schema, you can access both HUD questions and custom survey questions in the same way using the following API (example):
-
-    ```
+    
     https://www.hslynk.com/hmis-api/?urls.primaryName=Survey%20Service%20Api#/default/POST_v3-clients-dedupclientid-surveys-surveyid-responses
-    ```
 
 ### Update responses in HUD HMIS schema (necessary for canned HUD HMIS reports to work)
 1) Use the question's specific *updateURITemplate* to also add the response to the HMIS version specific schema.  This will validate the response, and store the response in a place from which HMIS reports can be generated.  API call example: 
@@ -37,9 +32,9 @@ If the HUD question is relationshiptohoh and this field belongs to enrollment en
 
 If the HUD question is relationshiptohoh and this field belongs to enrollment entity and as a result updateURITemplate would be 
 
-    ``GET hmis-clientapi/rest/v2017/clients/{clientid}/enrollments/{enrollmentid}``
+    GET hmis-clientapi/rest/v2017/clients/{clientid}/enrollments/{enrollmentid}
 
-    ``https://www.hslynk.com/hmis-api/?urls.primaryName=2017%20Apis#/default/PUT_clients-clientid-enrollments-enrollmentid``
+    https://www.hslynk.com/hmis-api/?urls.primaryName=2017%20Apis#/default/PUT_clients-clientid-enrollments-enrollmentid``
 
 ### Access the HUD and Survey Schema Data from the Big Data Warehouse
 
