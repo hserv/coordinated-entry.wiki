@@ -26,6 +26,7 @@
 
 2) The *updateURITemplate* will be maintained for each HUD question of type dropdown. Responses should be submitted using the *updateURITemplate*. Please note that this *updateURITemplate* is only a reference API that needs to be invoked to update the response. You need to map the exact request body from the API documentation that is relevant to the *updateURITemplate*.
 
+### Access the HUD and Survey Schema Data from the Big Data Warehouse
 3) The HMIS responses separately stored in the HMIS version specific schemas (v2017, v2016, etc.) will be available via the Data Warehouse also and used for canned HUD HMIS report generation, but not as JSON documents; just as tabular response codes, with the HMIS questions and picklist enumeration response values also available in separate tables in the same schema. 
 
 4) The HMIS questions and responses in the Survey Tool will be available via the Data Warehouse (Hive), along with the custom questions and responses.
