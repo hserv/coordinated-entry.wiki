@@ -6,16 +6,16 @@
   ``[paste example here]``
 
 ### Copy HUD HMIS version specific questions over to a new or existing custom question group
-* Question group(s) can be created using the following API (Example):
+* Question group(s) can be created using the following API (example):
 
   ``[paste example here]``
 
-* Add the HUD HMIS question to the question group using the following API (Example):
+* Add the HUD HMIS question to the question group using the following API (example):
 
   ``[paste example here]``
 
 ### Get survey responses to HUD HMIS questions
-* Now that HUD HMIS questions are part of survey schema, you can access both HUD questions and custom survey questions in the same way using the following API (Example):
+* Now that HUD HMIS questions are part of survey schema, you can access both HUD questions and custom survey questions in the same way using the following API (example):
 
   ``[paste example here]``
 
