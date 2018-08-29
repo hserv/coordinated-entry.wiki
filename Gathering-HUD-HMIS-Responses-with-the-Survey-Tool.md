@@ -32,5 +32,6 @@
 *Arriving 8/31/2018*: The HMIS responses separately stored in the HMIS version specific schemas (v2017, v2016, etc.) will be available via the Data Warehouse also and used for canned HUD HMIS report generation, but not as JSON documents; just as tabular response codes, with the HMIS questions and picklist enumeration response values also available in separate tables in the same schema. 
 
 #### Survey Schema Data
-The HMIS questions and responses in the Survey Tool will be available via the Data Warehouse (Hive), along with the custom questions and responses.
-     *Arriving 8/31/2018*: You will see a question table which represents a survey question and in addition to it, you would see hud_question_2017 and hud_question_2016 etc representing questions belong to different schema years.
+*Arriving 8/31/2018*: The HMIS questions and responses in the Survey Tool will be available via the Data Warehouse (Hive), along with the custom questions and responses.  
+
+You will see a question table which represents a survey question and in addition to it, you would see hud_question_2017 and hud_question_2016 etc representing questions belong to different schema years.
