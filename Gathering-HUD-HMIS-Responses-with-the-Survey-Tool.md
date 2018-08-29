@@ -39,4 +39,4 @@ The version specific HUD HMIS questions and picklist enumeration allowable respo
 #### Survey Schema Data
 *Arriving 8/31/2018*: The HMIS questions and responses in the Survey Tool will be available via the Data Warehouse (Hive), along with the custom questions and responses, as JSON 'snapshot' documents.  
 
-For HUD HMIS questions, you will see a question table which represents a survey question and adjacent to it, you will see a HUD HMIS schema question version indicator, e.g. ``hud_question_2017``, or ``hud_question_2016``, etc..
+You will see a question table which represents a survey question and adjacent to it, for HUD HMIS questions,  you will see a HUD HMIS schema question version indicator, e.g. ``hud_question_2017``, or ``hud_question_2016``, etc..
