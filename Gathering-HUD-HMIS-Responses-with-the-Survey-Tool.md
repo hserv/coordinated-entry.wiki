@@ -21,7 +21,8 @@
 
 ### Update responses in HUD HMIS schema (necessary for canned HUD HMIS reports to work)
 1) Use the question's specific *updateURITemplate* to also add the response to the HMIS version specific schema.  This will validate the response, and store the response in a place from which HMIS reports can be generated.  API call example: 
-  If the HUD question is relationshiptohoh and this field belogs to enrollment entity and as a result updateURITemplate would be 
+  
+If the HUD question is relationshiptohoh and this field belogs to enrollment entity and as a result updateURITemplate would be 
 
     PUT hmis-clientapi/rest/v2017/clients/{clientid}/enrollments/{enrollmentid}
 
