@@ -28,7 +28,7 @@ If the HUD question is relationshiptohoh and this field belongs to enrollment en
 
 API Docs: [https://www.hslynk.com/hmis-api/?urls.primaryName=2017%20Apis#/default/PUT_clients-clientid-enrollments-enrollmentid](https://www.hslynk.com/hmis-api/?urls.primaryName=2017%20Apis#/default/PUT_clients-clientid-enrollments-enrollmentid)
 
-2) The *updateURITemplate* will be maintained for each HUD question as applicable. Responses should be submitted using the *updateURITemplate*. Please note that this *updateURITemplate* is only a reference API that needs to be invoked to update the response. You need to map the exact request body from the API documentation that is relevant to the *updateURITemplate*.
+2) The *updateURITemplate* will be maintained for *each* HUD question. Responses should be submitted using the *updateURITemplate*. Please note that this *updateURITemplate* is only a reference API that needs to be invoked to update the response. You need to map the exact request body from the API documentation that is relevant to the *updateURITemplate*.
 
 If the HUD question is relationshiptohoh and this field belongs to enrollment entity and as a result updateURITemplate would be 
 
