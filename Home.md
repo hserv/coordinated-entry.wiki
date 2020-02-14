@@ -12,7 +12,7 @@ The three separate microservices are:
 
 [Housing Inventory Service](Housing-inventory-service) - Stores and serves housing inventory data.
 
-[Housing Matching Service](https://github.com/hserv/coordinated-entry/wiki/Monterey-housing-matching-service) - Matches clients to housing projects using assessment scores from custom client intake surveys.
+[Housing Matching Service](https://github.com/hserv/coordinated-entry/wiki/housing-matching-service) - Matches clients to housing projects using assessment scores from custom client intake surveys.
 
 [Custom Survey Service](custom-survey-service) - Enables the design and storage of custom client intake surveys.  This can be used to create scoreable client intake assessments.
 
